@@ -1,0 +1,16 @@
+# Ignore vendor files
+vendor/
+
+# Ignore uploads
+assets/uploads/laporan/*
+!assets/uploads/laporan/.gitkeep
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Optional: Ignore connection config if it has real passwords
+# config/koneksi.php
